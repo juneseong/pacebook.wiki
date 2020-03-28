@@ -14,4 +14,4 @@
 | `cover_photo_id`  | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-* index on username, email, session_token, unique: true
+* index on `username`, `email`, `session_token`, unique: true
