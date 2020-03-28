@@ -15,3 +15,47 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * index on `username`, `email`, `session_token`, unique: true
+
+### `posts`
+| column name  | data type | details                        |
+| ------------ | --------- | ------------------------------ | 
+| `id`         | integer   | not null, primary key          |
+| `body`       | string    | not null                       |
+| `photo_id`   | integer   |                                |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* `user_id` references `users`
+* index on `user_id`
+
+### `comments`
+| column name  | data type | details                        |
+| ------------ | --------- | ------------------------------ | 
+| `id`         | integer   | not null, primary key          |
+| `body`       | string    | not null                       |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* `user_id` references `users`
+* index on `user_id`
+
+### `likes`
+| column name     | data type | details                        |
+| --------------- | --------- | ------------------------------ | 
+| `id`            | integer   | not null, primary key          |
+| `likeable_type` | string    | not null                       |
+| `user_id`       | integer   | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
+* `user_id` references `users`
+* index on `user_id`
+
+### `friends`
+| column name  | data type | details                        |
+| ------------ | --------- | ------------------------------ | 
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+* `user_id` references `users`
+* index on `user_id`
