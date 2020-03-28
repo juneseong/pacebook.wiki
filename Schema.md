@@ -10,8 +10,8 @@
 | `last_name`       | string    | not null                       |
 | `birthdate`       | datetime  | not null                       |
 | `gender`          | string    | not null                       |
-| `prof_photo_id`   | integer   | not null, indexed, foreign key |
-| `cover_photo_id`  | integer   | not null, indexed, foreign key |
+| `prof_photo_id`   | integer   |                                |
+| `cover_photo_id`  | integer   |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * index on `username`, `email`, `session_token`, unique: true
