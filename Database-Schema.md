@@ -34,10 +34,12 @@
 | `id`         | integer   | not null, primary key          |
 | `body`       | string    | not null                       |
 | `user_id`    | integer   | not null, indexed, foreign key |
+| `post_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * `user_id` references `users`
-* index on `user_id`
+* `post_id` references `posts`
+* index on `user_id`, `post_id`
 
 ### `likes`
 | column name     | data type | details                        |
