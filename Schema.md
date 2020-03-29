@@ -15,7 +15,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * index on `username`, `email`, `session_token`, unique: true
-
+<br><br>
 ### `posts`
 | column name  | data type | details                        |
 | ------------ | --------- | ------------------------------ | 
@@ -27,7 +27,7 @@
 | `updated_at` | datetime  | not null                       |
 * `user_id` references `users`
 * index on `user_id`
-
+<br><br>
 ### `comments`
 | column name  | data type | details                        |
 | ------------ | --------- | ------------------------------ | 
@@ -40,7 +40,7 @@
 * `user_id` references `users`
 * `post_id` references `posts`
 * index on `user_id`, `post_id`
-
+<br><br>
 ### `likes`
 | column name     | data type | details                        |
 | --------------- | --------- | ------------------------------ | 
@@ -51,7 +51,7 @@
 | `updated_at`    | datetime  | not null                       |
 * `user_id` references `users`
 * index on `user_id`
-
+<br><br>
 ### `friends`
 | column name     | data type | details                        |
 | --------------- | --------- | ------------------------------ | 
