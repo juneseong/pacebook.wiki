@@ -53,11 +53,12 @@
 * index on `user_id`
 
 ### `friends`
-| column name  | data type | details                        |
-| ------------ | --------- | ------------------------------ | 
-| `id`         | integer   | not null, primary key          |
-| `user_id`    | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
+| column name     | data type | details                        |
+| --------------- | --------- | ------------------------------ | 
+| `id`            | integer   | not null, primary key          |
+| `user_id`       | integer   | not null, indexed, foreign key |
+| `other_user_id` | integer   | not null, indexed, foreign key |
+| `created_at`    | datetime  | not null                       |
+| `updated_at`    | datetime  | not null                       |
 * `user_id` references `users`
 * index on `user_id`
