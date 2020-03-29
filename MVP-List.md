@@ -1,4 +1,4 @@
-(Undecided), a facebook clone, is a social media website that allows users to publicly share profile, photos and texts that can be viewed, liked and commented by other users.
+**(undecided)**, a facebook clone, is a social media website that allows users to publicly share profile, photos and texts that can be viewed, liked and commented by other users.
 ### 1. Hosting on Heroku (_0.5 day_)
 ### 2. New account creation, login, and demo login (_1.5 days_)
 * Users can sign up, sign in, log out
