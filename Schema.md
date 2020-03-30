@@ -60,7 +60,7 @@
 | `id`            | integer   | not null, primary key          |
 | `user_id`       | integer   | not null, indexed, foreign key |
 | `other_user_id` | integer   | not null, indexed, foreign key |
-| `status`        | boolean   | not null, default: false       |
+| `status`        | boolean   | default: false                 |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 * `user_id`, `other_user_id` references `users`
