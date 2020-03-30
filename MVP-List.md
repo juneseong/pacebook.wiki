@@ -23,6 +23,7 @@
 * The comment and like count is displayed for each post
 ### 7. Friending/Search Users (_1.5 days_)
 * Users can add and remove friends
+* Users can receive friend request notifications
 * Users can search for other users to see that user’s profile
 * Profile has a list of friends
 ### 8. Production README (_0.5 day_)
