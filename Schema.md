@@ -54,13 +54,15 @@
 * `user_id` references `users`
 * index on `user_id`
 <br><br>
-### `friends`
+### `friendships`
 | column name     | data type | details                        |
 | --------------- | --------- | ------------------------------ | 
 | `id`            | integer   | not null, primary key          |
 | `user_id`       | integer   | not null, indexed, foreign key |
 | `other_user_id` | integer   | not null, indexed, foreign key |
+| `friend_status` | boolean   | not null, default: false       |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 * `user_id`, `other_user_id` references `users`
 * index on `user_id`, `other_user_id`
+* index on [`user_id`, `other_user_id`], unique: true
