@@ -11,7 +11,7 @@
 ### 4. Profiles (_2 days_)
 * Users have a public profile of their own posts
 * Profile has a cover and profile photo and can be updated by profile user
-* Profile has an ‘about’ section and can be updated by profile user
+* Profile has an ‘intro’ section and can be updated by profile user
 * Profile has a list of photos
 ### 5. Newsfeed (_1 day_)
 * Users have a private newsfeed of other users’ posts
