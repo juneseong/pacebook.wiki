@@ -17,11 +17,11 @@
 * Users have a private newsfeed of other users’ posts
 * Users can create a post on newsfeed
 * Users can edit or delete their post on newsfeed
-### 6. Comments/likes (_1 day_)
+### 6. Comments/Likes (_1 day_)
 * Users can post comments on each other’s posts
 * Users can ‘like’ each other’s posts
 * The comment and like count is displayed for each post
-### 7. Friending, Search Users (_1.5 days_)
+### 7. Friending/Search Users (_1.5 days_)
 * Users can add and remove friends
 * Users can search for other users to see that user’s profile
 * Profile has a list of friends
