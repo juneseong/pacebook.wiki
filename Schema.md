@@ -10,8 +10,9 @@
 | `last_name`       | string    | not null                       |
 | `birthdate`       | datetime  | not null                       |
 | `gender`          | string    | not null                       |
-| `prof_photo_id`   | integer   |                                |
-| `cover_photo_id`  | integer   |                                |
+| `intro_message`   | string    |                                |
+| `prof_photo_url`  | integer   |                                |
+| `cover_photo_url` | integer   |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * index on `username`, `email`, `session_token`, unique: true
@@ -45,6 +46,7 @@
 | column name     | data type | details                        |
 | --------------- | --------- | ------------------------------ | 
 | `id`            | integer   | not null, primary key          |
+| `likeable_id`   | integer   | not null                       |
 | `likeable_type` | string    | not null                       |
 | `user_id`       | integer   | not null, indexed, foreign key |
 | `created_at`    | datetime  | not null                       |
