@@ -11,8 +11,8 @@
 | `birthdate`       | datetime  | not null                       |
 | `gender`          | string    | not null                       |
 | `intro_message`   | string    |                                |
-| `prof_photo_url`  | integer   |                                |
-| `cover_photo_url` | integer   |                                |
+| `prof_img_url`    | integer   |                                |
+| `cover_img_url`   | integer   |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * index on `username`, `email`, `session_token`, unique: true
@@ -22,7 +22,7 @@
 | ------------ | --------- | ------------------------------ | 
 | `id`         | integer   | not null, primary key          |
 | `body`       | string    | not null                       |
-| `photo_url`  | integer   |                                |
+| `img_url`    | integer   |                                |
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
