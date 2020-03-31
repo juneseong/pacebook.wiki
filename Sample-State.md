@@ -84,11 +84,11 @@
         loading: true/false,
     },
     session: {
-      currentUser: 2
+      currentUserId: 2
     },
     errors: {
-      posts: [],
-      session: []
+      login: ["Incorrect username/password combination"],
+      postForm: ["Post body cannot be blank"]
     },
 }
 ```
