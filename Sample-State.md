@@ -89,6 +89,6 @@
     errors: {
       login: ["Incorrect username/password combination"],
       postForm: ["Post body cannot be blank"]
-    },
+    }
 }
 ```
