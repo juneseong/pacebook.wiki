@@ -54,6 +54,7 @@
 | `updated_at`    | datetime  | not null                       |
 * `user_id` references `users`
 * index on `user_id`
+* index on [`likeable_id`, `likeable_type`]
 <br><br>
 ### `friendships`
 | column name     | data type | details                        |
