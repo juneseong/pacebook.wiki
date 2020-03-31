@@ -14,7 +14,7 @@
                 profImgUrl: "google.com/prof1.jpg",
                 coverImgUrl: "google.com/cover1.jpg",
                 createdAt: "March 30, 2020",
-                authoredPosts: [1, 2],
+                authoredPostIds: [1, 2],
                 friendsIds: [2]
             },
             2: {
@@ -29,7 +29,7 @@
                 profImgUrl: "google.com/prof2.jpg",
                 coverImgUrl: "google.com/cover2.jpg",
                 createdAt: "March 30, 2020",
-                authoredPosts: [3],
+                authoredPostIds: [3],
                 friendIds: [1]
             }
         },
