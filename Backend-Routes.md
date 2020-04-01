@@ -13,9 +13,9 @@
 * `PATCH /api/posts/:id` - edit a post
 * `DELETE /api/posts/:id` - remove a post
 ### `comments`
-* `POST /api/posts` - create a comment
-* `PATCH /api/posts/:id` - edit a comment
-* `DELETE /api/posts/:id` - remove a comment
+* `POST /api/posts/:post_id/comments` - create a comment
+* `PATCH /api/comments/:id` - edit a comment
+* `DELETE /api/comments/:id` - remove a comment
 ### `likes`
 * `POST /api/posts/:post_id/likes` - like a post
 * `DELETE /api/posts/:post_id/likes` - unlike a post
