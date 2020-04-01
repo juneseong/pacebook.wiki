@@ -7,7 +7,7 @@ Our components are organized as follows:
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
 
-## Frontend Routes
+### Frontend Routes
 | Path                           | Component     | Details          |
 | ------------------------------ | ------------- | ---------------- |
 | `/`                            | Splash        | Splash view      |
