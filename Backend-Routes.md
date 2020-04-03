@@ -18,9 +18,8 @@
 * `DELETE /api/comments/:id` - remove a comment
 ### `likes`
 * `POST /api/posts/:post_id/likes` - like a post
-* `DELETE /api/posts/:post_id/likes` - unlike a post
 * `POST /api/comments/:comment_id/likes` - like a comment
-* `DELETE /api/comments/:comment_id/likes` - unlike a comment
+* `DELETE /api/likes/:id` - unlike a post or a comment
 ### `friendships`
 * `POST /api/friendships` - send a friend request
 * `DELETE /api/friendships/:id` - delete a friend or cancel a friend request
