@@ -11,8 +11,6 @@
 | `birthdate`       | datetime  | not null                       |
 | `gender`          | string    | not null                       |
 | `intro_message`   | string    |                                |
-| `prof_img_url`    | integer   |                                |
-| `cover_img_url`   | integer   |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * index on `username`, `email`, `session_token`, unique: true
@@ -22,7 +20,6 @@
 | ------------ | --------- | ------------------------------ | 
 | `id`         | integer   | not null, primary key          |
 | `body`       | string    | not null                       |
-| `img_url`    | integer   |                                |
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
@@ -30,17 +27,18 @@
 * index on `user_id`
 <br><br>
 ### `comments`
-| column name  | data type | details                        |
-| ------------ | --------- | ------------------------------ | 
-| `id`         | integer   | not null, primary key          |
-| `body`       | string    | not null                       |
-| `user_id`    | integer   | not null, indexed, foreign key |
-| `post_id`    | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
+| column name         | data type | details                        |
+| ------------------- | --------- | ------------------------------ | 
+| `id`                | integer   | not null, primary key          |
+| `body`              | string    | not null                       |
+| `parent_comment_id` | integer   | indexed, foreign key           |
+| `user_id`           | integer   | not null, indexed, foreign key |
+| `post_id`           | integer   | not null, indexed, foreign key |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
 * `user_id` references `users`
 * `post_id` references `posts`
-* index on `user_id`, `post_id`
+* index on `parent_comment_id`, `user_id`, `post_id`
 <br><br>
 ### `likes`
 | column name     | data type | details                        |
@@ -60,8 +58,8 @@
 | column name     | data type | details                        |
 | --------------- | --------- | ------------------------------ | 
 | `id`            | integer   | not null, primary key          |
-| `user_id`       | integer   | not null, indexed, foreign key |
-| `other_user_id` | integer   | not null, indexed, foreign key |
+| `requester_id`  | integer   | not null, indexed, foreign key |
+| `requestee_id`  | integer   | not null, indexed, foreign key |
 | `status`        | boolean   | default: false                 |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
