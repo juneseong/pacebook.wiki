@@ -10,7 +10,7 @@
 | `last_name`       | string    | not null                       |
 | `birthdate`       | datetime  | not null                       |
 | `gender`          | string    | not null                       |
-| `intro_message`   | string    |                                |
+| `bio`             | string    |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * index on `username`, `email`, `session_token`, unique: true
