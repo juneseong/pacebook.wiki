@@ -5,13 +5,13 @@
 * Users can use a demo login to try the site
 * Users can’t use certain features without logging in (creating posts, comments and likes)
 ### 3. Profiles (04/08/2020 _2 days_)
-* Users have a public profile of their own posts
 * Profile has a cover and profile photo and can be updated by profile user
 * Profile has an ‘intro’ section and can be updated by profile user
 * Profile has a list of photos
 ### 4. Posts (04/10/2020 _2 days_)
 * Users can create posts with text and/or photos
 * Users can edit and delete existing posts
+* Users have a public profile of their own posts
 * Users can post on each others’ walls
 ### 5. Newsfeed (04/14/2020 _1 day_)
 * Users have a private newsfeed of other users’ posts
