@@ -19,6 +19,7 @@
 * Users can edit or delete their post on newsfeed
 ### 6. Comments (04/15/2020 _1 day_)
 * Users can post comments on each other’s posts
+* Users can post comments on other users' comments
 * The comment count is displayed for each post
 ### 7. Friending (04/16/2020 _1.5 days_)
 * Users can add and remove friends
