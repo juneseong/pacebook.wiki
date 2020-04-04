@@ -4,6 +4,7 @@
 ### `users`
 * `GET /api/users` - returns the user information of displayed posts and for the user search feature
 * `POST /api/users` - sign up
+* `GET /api/users/:id` - get a user's information
 * `PATCH /api/users/:id` - edit a user's information
 ### `session`
 * `POST /api/session` - log in
