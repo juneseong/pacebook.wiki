@@ -25,8 +25,8 @@
 * Users can add and remove friends
 * Users can receive friend request notifications
 * Profile has a list of friends
-### 8. Likes/Search Users (BONUS)
+### 8. Production README (04/17/2020 _0.5 day_)
+### 9. Likes/Search Users (_BONUS_)
 * Users can ‘like’ each other’s posts
 * The like count is displayed for each post
 * Users can search for other users to see that user’s profile
-### 9. Production README (04/17/2020 _0.5 day_)
