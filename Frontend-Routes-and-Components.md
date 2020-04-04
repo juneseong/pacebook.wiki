@@ -9,16 +9,18 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 ### `Main` Components
 * `/`
-  * `Splash` (_when logged out_)
+  * `Splash` - _when logged out_
     * `SignInForm` 
     * `SignUpForm`
-  * `Splash` (_when logged in_)
+  * `Splash` - _when logged in_
     * `PostForm`
     * `PostIndex`
+      * `PostIndexItem`
+        * `CommentsList`
 * `/users/:userId`
-  * `UserProfile`
-    * `UserAbout`
-    * `UserFriends`
+  * `Profile`
+    * `About`
+    * `Friends`
     * `UserPost`
     * `PostForm`
     * `PostIndex`
