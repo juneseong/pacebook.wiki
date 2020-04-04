@@ -8,8 +8,10 @@
 | `session_token`   | string    | not null, indexed, unique      |
 | `first_name`      | string    | not null                       |
 | `last_name`       | string    | not null                       |
-| `birth_date`       | datetime  | not null                       |
+| `birth_date`      | datetime  | not null                       |
 | `gender`          | string    | not null                       |
+| `city`            | string    |                                |
+| `state`           | string    |                                |
 | `school`          | string    |                                |
 | `work`            | string    |                                |
 | `bio`             | text      |                                |
