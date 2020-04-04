@@ -68,13 +68,14 @@
                 postId: 2,
                 body: "I love your picture!",
                 createdAt: "March 30, 2020",
-                likeIds: [88]
+                likeIds: [88],
+                childCommentIds: [2]
             },
             2: {
                 id: 2,
                 userId: 1,
                 postId: 3,
-                body: "What do you want for lunch?",
+                body: "Me too!",
                 createdAt: "March 30, 2020",
                 likeIds: []
             }
