@@ -7,10 +7,10 @@ Our components are organized as follows:
 
 ## `Main` Components
 * `/`
-  * `Splash` - _when logged out_
+  * `Splash (when logged out)`
     * `SignInForm` 
     * `SignUpForm`
-  * `Splash` - _when logged in_
+  * `Newsfeed (when logged in)`
     * `PostForm`
     * `PostIndex`
       * `PostIndexItem`
@@ -23,7 +23,8 @@ Our components are organized as follows:
       * `Overview`
       * `WorkEducation`
       * `ContactInfo`
-    * `BioEditForm`
+    * `Bio`
+      * `BioEditForm`
     * `FriendsList`
       * `FriendsListItem`
     * `UserPost`
@@ -32,8 +33,7 @@ Our components are organized as follows:
       * `PostIndexItem`
         * `CommentsList`
           * `CommentsListItem`
-    * `ProfileDetail`
-      * `ProfileEditForm`
 * `/posts/:postId`
-  * `PostForm`
-  * `PostIndex`
+  * `PostIndexItem`
+    * `CommentsList`
+      * `CommentsListItem`
