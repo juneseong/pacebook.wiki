@@ -23,3 +23,12 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `PostForm`
     * `PostIndex`
       * `PostIndexItem`
+        * `CommentsList`
+          * `CommentsListItem`
+    * `ProfileDetail`
+      * `ProfileEditForm`
+    * `FriendsList`
+      * `FriendsListItem`
+* `/posts/:postId`
+  * `PostForm`
+  * `PostIndex`
