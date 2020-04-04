@@ -8,7 +8,7 @@
 | `session_token`   | string    | not null, indexed, unique      |
 | `first_name`      | string    | not null                       |
 | `last_name`       | string    | not null                       |
-| `birthdate`       | datetime  | not null                       |
+| `birth_date`       | datetime  | not null                       |
 | `gender`          | string    | not null                       |
 | `school`          | string    |                                |
 | `work`            | string    |                                |
