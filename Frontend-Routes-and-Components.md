@@ -5,9 +5,7 @@ Our components are organized as follows:
     * `Main`
     * `Footer`
 
-The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
-
-### `Main` Components
+## `Main` Components
 * `/`
   * `Splash` - _when logged out_
     * `SignInForm` 
@@ -17,10 +15,17 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `PostIndex`
       * `PostIndexItem`
         * `CommentsList`
+          * `CommentsListItem`
 * `/users/:userId`
   * `Profile`
     * `About`
-    * `Friends`
+      * `AboutEditForm`
+      * `Overview`
+      * `WorkEducation`
+      * `ContactInfo`
+    * `BioEditForm`
+    * `FriendsList`
+      * `FriendsListItem`
     * `UserPost`
     * `PostForm`
     * `PostIndex`
@@ -29,8 +34,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
           * `CommentsListItem`
     * `ProfileDetail`
       * `ProfileEditForm`
-    * `FriendsList`
-      * `FriendsListItem`
 * `/posts/:postId`
   * `PostForm`
   * `PostIndex`
