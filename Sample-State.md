@@ -8,7 +8,7 @@
                 email: "june@email.com",
                 firstName: "June",
                 lastName: "Seong",
-                birthdate: "June 25, 1993",
+                birthDate: "June 25, 1993",
                 gender: "Female",
                 bio: "Hello World!",
                 profImgUrl: "google.com/prof1.jpg",
